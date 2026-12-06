@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT } from './config.mjs';
 import { esc } from './markdown.mjs';
 import { formatInTz } from './time.mjs';
 import { googleCalendarUrl } from './ics.mjs';

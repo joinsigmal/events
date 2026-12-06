@@ -1,5 +1,5 @@
 ---
-title: "to be updated"
+title: "The Emergence and Evolution of NLP"
 summary: To be updated
 category: Talk
 mode: virtual
@@ -11,10 +11,11 @@ meeting_link: https://meet.google.com
 audience:
   - Begineers
   - AI/ML enthusiasts
-  - Math enthusiasts
+banner: banner.jpeg
+tags: [NLP]
 speakers:
-  - TBU | TBU
-organizer: joinsigmal
+  - Lior Gazit | ML Engineer, S&P Dow Jones Indices
+organizer: Tamajit
 posted_by: joinsigmal
 ---
 

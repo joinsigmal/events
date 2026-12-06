@@ -1,21 +1,18 @@
 ---
-title: "to be updated"
+title: "LogicLooM 4.0 Prelims"
 summary: To be updated
-category: Talk
+category: Competition
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2025-05-10 00:00
+end: 2025-05-27 00:01
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com
 audience:
-  - Begineers
+  - Beginners
   - AI/ML enthusiasts
-  - Math enthusiasts
-speakers:
-  - TBU | TBU
-organizer: joinsigmal
-posted_by: joinsigmal
+organizer: LogicLooM 4.0
+posted_by: logicloom-sigmal
 ---
 
 

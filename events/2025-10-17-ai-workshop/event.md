@@ -11,6 +11,7 @@ audience:
   - Begineers
   - AI/ML enthusiasts
 tags: [LLMs, prompting, NLP, hands-on, Deep Learning, AI in Healthcare, Bayesian statistics]
+banner: poster.png
 speakers:
   - Indranil Bhattacharya | Data Scientist, RNTBCI
   - Somsubhra De | Student Researcher

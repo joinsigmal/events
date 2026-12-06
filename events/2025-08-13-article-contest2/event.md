@@ -1,10 +1,10 @@
 ---
-title: "to be updated"
+title: "Article Contest 2.0"
 summary: To be updated
 category: Talk
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2025-08-13 00:00
+end: 2025-08-25 00:01
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com
@@ -12,8 +12,7 @@ audience:
   - Begineers
   - AI/ML enthusiasts
   - Math enthusiasts
-speakers:
-  - TBU | TBU
+banner: poster.png
 organizer: joinsigmal
 posted_by: joinsigmal
 ---

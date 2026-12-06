@@ -1,21 +1,20 @@
 ---
-title: "to be updated"
+title: "LogicLooM 3.0 NLP Challenge"
 summary: To be updated
-category: Talk
+category: Hackathon
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2025-01-02 00:00
+end: 2025-01-05 00:01
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com
 audience:
-  - Begineers
+  - Beginners
   - AI/ML enthusiasts
-  - Math enthusiasts
 speakers:
   - TBU | TBU
-organizer: joinsigmal
-posted_by: joinsigmal
+organizer: LogicLooM 3.0
+posted_by: logicloom-sigmal
 ---
 
 

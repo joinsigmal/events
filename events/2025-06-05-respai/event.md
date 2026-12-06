@@ -5,8 +5,8 @@ category: Talk
 mode: in-person
 address: Ramanujan Block, RJN 101
 location: Opp. OAT, Next to CLT, IIT Madras campus
-start: 2026-06-01 10:30
-end: 2026-06-01 12:30
+start: 2025-06-01 10:30
+end: 2025-06-01 12:30
 timezone: Asia/Kolkata
 map_url: https://share.google/76Gz5VktpJNwH0RHM
 capacity: 80

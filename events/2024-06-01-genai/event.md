@@ -14,6 +14,7 @@ registration_url: https://iitmparadox.org/events/19
 audience:
   - Begineers
   - AI/ML enthusiasts
+banner: workshopflyer.png
 tags: [GenAI]
 speakers:
   - Prof. Sudarshan Iyengar | HoD, Computer Science and Engg., IIT Ropar

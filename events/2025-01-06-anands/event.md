@@ -1,21 +1,23 @@
 ---
-title: "to be updated"
+title: "Navigating the Realms of Data science"
 summary: To be updated
 category: Talk
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2025-01-06 18:00
+end: 2025-01-06 20:00
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com
+tags: [Data science]
 audience:
-  - Begineers
+  - Beginners
   - AI/ML enthusiasts
-  - Math enthusiasts
+  - Working professionals
 speakers:
-  - TBU | TBU
-organizer: joinsigmal
-posted_by: joinsigmal
+  - S Anand | CEO, Gramener
+banner: workshop.png
+organizer: LogicLooM 3.0
+posted_by: logicloom-sigmal
 ---
 
 

@@ -26,6 +26,10 @@ fs.mkdirSync(DIST, { recursive: true });
 // static assets
 fs.cpSync(path.join(ROOT, 'src', 'css'), path.join(DIST, 'assets'), { recursive: true });
 fs.cpSync(path.join(ROOT, 'src', 'js'), path.join(DIST, 'assets'), { recursive: true });
+// any images/fonts you drop in src/assets/ are published at <site>/assets/
+if (fs.existsSync(path.join(ROOT, 'src', 'assets'))) {
+  fs.cpSync(path.join(ROOT, 'src', 'assets'), path.join(DIST, 'assets'), { recursive: true });
+}
 fs.writeFileSync(path.join(DIST, 'assets', 'favicon.svg'), faviconSvg());
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 

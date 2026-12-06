@@ -1,10 +1,10 @@
 ---
-title: "to be updated"
+title: "LogicLooM 2.0 Quiz Round"
 summary: To be updated
-category: Talk
+category: Competition
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2024-05-11 00:00
+end: 2024-05-12 00:01
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com

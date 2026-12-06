@@ -1,20 +1,20 @@
 ---
-title: "to be updated"
+title: "Data and AI for Institutions and Marketing"
 summary: To be updated
 category: Talk
 mode: virtual
-start: 2023-01-01 00:00
-end: 2024-01-01 00:01
+start: 2023-11-16 17:00
+end: 2023-11-16 18:01
 timezone: Asia/Kolkata
 registration_url: https://example.com
 meeting_link: https://meet.google.com
 audience:
-  - Begineers
-  - AI/ML enthusiasts
-  - Math enthusiasts
+  - Beginners
+  - Data science enthusiasts
+tags: [Data science, AI, Marketing]
 speakers:
-  - TBU | TBU
-organizer: joinsigmal
+  - Akash Amritkar | CEO, Fluidata Analytics
+organizer: Tamajit
 posted_by: joinsigmal
 ---
 
