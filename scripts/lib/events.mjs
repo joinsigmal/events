@@ -138,7 +138,7 @@ export function loadEvents(root, config) {
       else if (!fs.existsSync(path.join(folder, b))) err(`"banner" file "${b}" was not found in the event folder.`);
       else {
         const size = fs.statSync(path.join(folder, b)).size;
-        if (size > 2 * 1024 * 1024) err(`Banner is ${(size / 1048576).toFixed(1)} MB. Please keep it under 2 MB.`);
+        if (size > 5 * 1024 * 1024) err(`Banner is ${(size / 1048576).toFixed(1)} MB. Please keep it under 5 MB.`);
         banner = b;
       }
     } else {
