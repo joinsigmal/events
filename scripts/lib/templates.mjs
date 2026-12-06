@@ -35,7 +35,7 @@ export function layout({ config, title, description, root, page, body, image, ca
 <meta property="og:type" content="website">
 ${canonical && siteUrl ? `<link rel="canonical" href="${esc(siteUrl + canonical)}">\n<meta property="og:url" content="${esc(siteUrl + canonical)}">` : ''}
 ${absImage ? `<meta property="og:image" content="${esc(absImage)}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
-<link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${root}assets/favicon.ico" type="image/x-icon">
 <link rel="alternate" type="text/calendar" title="${esc(config.name)} events" href="${root}events.ics">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,15 +85,15 @@ ${body}
   <div class="wrap footer-inner">
     <div>
       <a class="brand brand-foot" href="${root}">
-        <span class="brand-mark" aria-hidden="true">${logoSvg()}</span>
+        <span class="brand-mark" aria-hidden="true"><img src="${root}assets/sigmal_icon-bgremoved.png"></img></span>
         <span class="brand-text"><strong>${esc(config.name)}</strong><small>Events</small></span>
       </a>
       <p class="foot-note">${esc(config.tagline)}</p>
     </div>
     <div class="foot-links">
+      <a href="/">Home</a>
       <a href="${root}#events">Events</a>
       <a href="${root}#calendar">Calendar</a>
-      <a href="${root}events.ics">Calendar feed (.ics)</a>
       <a href="https://github.com/${esc(config.repo)}" target="_blank" rel="noopener">GitHub</a>
       ${socialLinks.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join('')}
     </div>
