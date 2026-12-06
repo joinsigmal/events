@@ -3,7 +3,8 @@ title: "Responsible AI workshop"
 summary: A discussion on Responsible AI
 category: Talk
 mode: in-person
-address: Ramanujan Block, RJN 101, Opp. OAT, Next to CLT
+address: Ramanujan Block, RJN 101
+location: Opp. OAT, Next to CLT, IIT Madras campus
 start: 2026-06-01 10:30
 end: 2026-06-01 12:30
 timezone: Asia/Kolkata

@@ -3,7 +3,8 @@ title: "Decoding Generative AI"
 summary: A discussion on the recent advances in the field of Generative AI
 category: Talk
 mode: in-person
-address: ICSR Hall-1, IIT Madras campus
+address: ICSR Hall-1
+location: ICSR 1st floor, IIT Madras campus
 start: 2024-06-01 10:00
 end: 2024-06-01 12:00
 timezone: Asia/Kolkata
