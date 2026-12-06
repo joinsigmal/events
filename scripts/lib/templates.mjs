@@ -55,7 +55,7 @@ ${absImage ? `<meta property="og:image" content="${esc(absImage)}">\n<meta name=
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="${root}" aria-label="${esc(config.name)} home">
-      <span class="brand-mark" aria-hidden="true">${logoSvg()}</span>
+      <!--<span class="brand-mark" aria-hidden="true">${logoSvg()}</span>-->
       <span class="brand-text"><strong>${esc(config.name)}</strong><small>Events</small></span>
     </a>
     <nav class="nav-links" id="nav-links" aria-label="Main">
@@ -99,7 +99,7 @@ ${body}
     </div>
   </div>
   <div class="wrap foot-bottom">
-    <span>© <span id="year">${new Date().getFullYear()}</span> ${esc(config.name)}. Community-built with pull requests.</span>
+    <span>© <span id="year">${new Date().getFullYear()}</span> ${esc(config.name)}.</span>
     <a href="#top" class="to-top">Back to top ↑</a>
   </div>
 </footer>
