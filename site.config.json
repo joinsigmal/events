@@ -1,0 +1,36 @@
+{
+  "name": "SiGMaL",
+  "siteTitle": "SiGMaL Events",
+  "tagline": "Every SiGMaL event, upcoming, recent and past, in one place.",
+  "description": "The home of everything SiGMaL organises: workshops, talks, reading groups and meetups. Browse the calendar, find your next event and register.",
+  "repo": "joinsigmal/events",
+  "branch": "main",
+  "siteUrl": "https://joinsigmal.github.io/events/",
+  "defaultTimezone": "Asia/Kolkata",
+  "timezoneLabels": {
+    "Asia/Kolkata": "IST",
+    "Africa/Lagos": "WAT",
+    "UTC": "UTC",
+    "Europe/London": "UK",
+    "America/New_York": "ET"
+  },
+  "weekStart": 1,
+  "recentDays": 30,
+  "contactEmail": "",
+  "social": {
+    "linkedin": "https://linkedin.com/company/ml-decoded",
+    "youtube": "https://www.youtube.com/@ml_decoded",
+    "x": "https://x.com/ml_decoded",
+    "website": "https://joinsigmal.github.io/"
+  },
+  "categories": [
+    { "name": "Workshop", "emoji": "🛠️" },
+    { "name": "Talk", "emoji": "🎤" },
+    { "name": "Reading Group", "emoji": "📚" },
+    { "name": "Hackathon", "emoji": "💻" },
+    { "name": "Meetup", "emoji": "🤝" },
+    { "name": "Conference", "emoji": "🏛️" },
+    { "name": "Competition", "emoji": "🏆" },
+    { "name": "Other", "emoji": "✨" }
+  ]
+}

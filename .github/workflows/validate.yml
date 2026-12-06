@@ -1,0 +1,27 @@
+name: Validate events
+
+# Runs on every pull request so contributors get instant, friendly feedback
+# (errors show up as annotations right on their event.md file).
+on:
+  pull_request:
+    paths:
+      - 'events/**'
+      - 'src/**'
+      - 'scripts/**'
+      - 'site.config.json'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate event files
+        run: node scripts/validate.mjs
+      - name: Test build
+        run: node scripts/build.mjs
