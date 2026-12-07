@@ -62,10 +62,10 @@ ${absImage ? `<meta property="og:image" content="${esc(absImage)}">\n<meta name=
       <span class="brand-text"><strong>${esc(config.name)}</strong><small>Events</small></span>
     </a>
     <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="/">Home</a>
       <a href="${root}#events">Events</a>
       <a href="${root}#calendar">Calendar</a>
       <a href="${root}#contribute">Add an event</a>
-      <a href="${root}events.ics" title="Subscribe in Google, Apple or Outlook calendar">Subscribe</a>
     </nav>
     <div class="nav-actions">
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
@@ -91,7 +91,8 @@ ${body}
         <span class="brand-mark" aria-hidden="true"><img src="${root}assets/sigmal_icon-bgremoved.png"></img></span>
         <span class="brand-text"><strong>${esc(config.name)}</strong><small>Events</small></span>
       </a>
-      <p class="foot-note">${esc(config.tagline)}</p>
+      <p class="foot-note">${esc(config.tagline)}<br>
+      ✉️ sigmalcommunity@googlegroups.com, sigmal-owner@python.org</p>
     </div>
     <div class="foot-links">
       <a href="/">Home</a>

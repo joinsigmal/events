@@ -29,10 +29,12 @@ The **1st AI4ALL student-led workshop** organized at IITM BS, steered by Shubham
 ## What will be covered
  
 - **Workshop:** The art of prompt engineering, a hands-on session
-- **Talk:** Data preprocessing and why it matters so much for model quality
-- **Talk:** AI for healthcare, AI-Driven Cancer Analysis
-- **Talk:** Dirichlet distributions, an introduction to Bayesian statistics
-- **Talk:** A Theoretical approach to Deep Learning
+
+**Talks:**
+- Data preprocessing and why it matters so much for model quality
+- AI for healthcare, AI-Driven Cancer Analysis
+- Dirichlet distributions, an introduction to Bayesian statistics
+- A Theoretical approach to Deep Learning
  
 ## Who is this for
  
@@ -46,8 +48,7 @@ All sessions will be held online over Google Meet. Registration is required for 
  
 The event concluded successfully. The transparency report is available [here](https://joinsigmal.github.io/ai4all/AI_workshop_report_fin_v5.pdf).
  
-## Links
+## Links to Recorded sessions
  
-- Event page: https://sites.google.com/ds.study.iitm.ac.in/pisq-seminar-mls
-- Registration portal (now closed): https://mlseries.pythonanywhere.com
+- [Event page](https://sites.google.com/ds.study.iitm.ac.in/pisq-seminar-mls)
 
