@@ -15,6 +15,7 @@ audience:
   - Begineers
   - AI/ML enthusiasts
 tags: [GenAI]
+banner: poster.jpg
 speakers:
   - Piyush Wairale | Founder, PiyushAI
 organizer: LogicLooM 4.0
