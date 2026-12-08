@@ -8,6 +8,7 @@ end: 2025-05-19 21:00
 timezone: Asia/Kolkata
 registration_url: https://iitmparadox.org/events/register/21
 meeting_link: https://meet.google.com/eyh-ixow-fux
+banner: banner.jpg
 audience:
   - Begineers
   - NLP enthusiasts
